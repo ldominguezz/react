@@ -21,7 +21,7 @@
             <p>{descripcion}</p>
           </div>
           <button
-            className={`button-apply-job`}
+            className={`button-apply-job ${buttonClass}`}
             onClick={handleClick}
           >
             {text}
